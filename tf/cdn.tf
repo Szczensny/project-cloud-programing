@@ -47,12 +47,4 @@ resource "aws_cloudfront_distribution" "cf" {
   viewer_certificate {
     cloudfront_default_certificate = true
   }
-
-  tags = {
-    Environment = "prod"
-  }
-}
-
-output "cdn_url" {
-  value = aws_cloudfront_distribution.cf.domain_name
 }
